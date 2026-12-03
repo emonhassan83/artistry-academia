@@ -10,8 +10,6 @@ node_modules/
 .pnp.js
 
 # Environment Variables & Secret Files
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -58,7 +56,6 @@ coverage/
 .DS_Store
 Thumbs.db
 .idea/
-.vscode/*
 !.vscode/extensions.json
 *.suo
 *.ntvs*
@@ -73,3 +70,4 @@ Thumbs.db
 scratch/
 tmp/
 temp/
+config.bat
